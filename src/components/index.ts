@@ -1,0 +1,9 @@
+export { default as Header } from "./Header";
+export { default as Footer } from "./Footer";
+export { default as Hero } from "./Hero";
+export { default as ServicesGrid } from "./ServicesGrid";
+export { default as WhyChooseUs } from "./WhyChooseUs";
+export { default as FeaturedProjects } from "./FeaturedProjects";
+export { default as Testimonials } from "./Testimonials";
+export { default as ServiceAreas } from "./ServiceAreas";
+export { default as ContactCTA } from "./ContactCTA";
